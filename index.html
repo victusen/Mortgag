@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles/index.css">
+  <title>Mortgage repayment calculator</title>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <section id="left" role="banner">
+        <div class="top-seg">
+          <h1>Mortgage Calculator</h1>
+          <p class="clear label" role="button" tabindex="1">Clear All</p>
+        </div>
+        <div class="calculation-seg" role="form">
+          <div class="input-item Amount">
+            <label for="amount" class="label">Mortgage Amount</label>
+            <div class="input-holder">
+              <button class="inputName" tabindex="-1">&pound;</button>
+              <input type="text" id="amount" required>
+            </div>
+          </div>
+          <div class="input-item-row">
+            <div class="input-item Term">
+              <label for="years" class="label">Mortgage Term</label>
+              <div class="input-holder">
+                <input type="text" id="years" required>
+                <button class="inputName" tabindex="-1">years</button>
+              </div>
+            </div>
+            <div class="input-item Rate">
+              <label for="rate" class="label">Interest Rate</label>
+              <div class="input-holder">
+                <input type="text" id="rate" required>
+                <button class="inputName" tabindex="-1">&percnt;</button>
+              </div>
+            </div>
+          </div>
+          <div class="input-item checkbox" role="form" aria-required="true">
+            <label for="rate" class="label">Mortgage Type</label>
+            <div class="input-holder check">
+              <input type="radio" id="repayment" name="mortgage-type" value="repay" checked>
+              <label for="repayment" class="bold">Repayment</p>
+            </div>
+            <div class="input-holder check">
+              <input type="radio" id="interest" value="earn" tabindex="0" name="mortgage-type">
+              <label for="interest" class="bold">Interest Only</p>
+            </div>
+          </div>
+        </div>
+        <div class="submit-seg" role="button" tabindex="0">
+          <img src="assets/images/icon-calculator.svg" alt="">
+          <p class="bold">Calculate Repayments</p>
+        </div>
+      </section>
+
+      <section id="right">
+        <div class="empty-page-container">
+          <img src="assets/images/illustration-empty.svg" alt="<">
+          <div class="empty-page-texts">
+            <h1 class="">Results shown here</h1>
+            <p id="right-section-text">Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+          </div>
+        </div>
+        <div class="result-page hidden">
+          <div class="result-page-text">
+            <h1>Your result</h1>
+            <p id="right-section-text">Your results are shown below based on the information you provided. To adjust the results, edit the form and click "calculate repayments" again.</p>
+          </div>
+          <div class="evaluation-box">
+            <div class="up-section">
+              <p id="right-section-text" data-id="monthly-value-text">Your monthly `${}`</p>
+              <h2 id="monthly"></h2>
+            </div>
+            <div class="lower-section">
+              <p id="right-section-text" data-id="total-value-text">Total you'll `${}` over the term</p>
+              <h1 id="total">£539,322.94</h1>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>
